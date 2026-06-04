@@ -1,0 +1,214 @@
+/* css common code start */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+body {
+    font-family: 'Trebuchet MS', sans-serif;
+    background: #f2f4f8;
+    overflow-x: hidden;
+}
+h1,
+h4,
+h3,
+h4,
+h5,
+h6,
+a,
+p,
+ol,
+ul,
+li {
+    padding: 0;
+    margin: 0;
+}
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+.row {
+    display: flex;
+}
+
+iconify-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 0;
+    font-size: 24px;
+}
+
+
+.iconWrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+    width: 40px;
+    height: 40px;
+    line-height: 0;
+    background: #ef4a23;
+    border-radius: 50%;
+    color: #fff;
+}
+
+/* css common code end */
+/* service section styling start */
+
+#service {
+    padding: 50px 0;
+}
+#service .row {
+    align-items: center;
+    justify-content: space-between;
+}
+#service .serviceCard {
+    width: 24%;
+    border-radius: 5px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.05);
+    display: flex;
+    align-items: center;
+    background: #fff;
+    padding: 15px 20px;
+}
+#service .serviceCard .serviceCardIcon  {
+    margin-right: 15px;
+}
+#service .serviceCard .serviceCardText {
+     flex: 1;
+}
+#service .serviceCard .serviceCardText h4 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 7px;
+    color: #000;
+}
+#service .serviceCard .serviceCardText p {
+    font-size: 12px;
+    color: #444;
+    font-weight: 500;
+}
+/* service section styling end */
+/* feature product section styling start */
+
+#featureProduct {
+    padding: 50px 0;
+}
+#featureProduct .row {
+    align-items: start;
+    justify-content: space-between;
+    text-align: center;
+}
+#featureProduct .container h2 {
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: 0.012em;
+    color: #000;
+    line-height: 150%;
+    text-align: center;
+}
+#featureProduct .container p {
+    font-size: 14px;
+    color: #444;
+    font-weight: 500;
+    letter-spacing: 0;
+    text-align: center;
+    margin: 5px 0 25px 0;
+}
+#featureProduct .featureCard {
+    width: 12%;
+    padding: 15px ;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+}
+#featureProduct .featureCard .featureCardImg {
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#featureProduct .featureCard .featureCardText h5 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #000;
+    margin: 5px 0;
+}
+/* feature product section styling end */
+/* banner section styling start */
+#banner {
+    padding: 50px 0;
+}
+
+#banner .row {
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px;
+    border-radius: 5px;
+        background: linear-gradient(125deg, #0bc1e9, #3749bb, #00237e);
+    animation: gradient 15s ease infinite;
+}
+#banner .bannerText {
+    display: flex;
+    align-items: center;
+    color: #fff;
+}
+#banner .bannerText .locationIcon{
+    color: #fff;
+    background: none;
+}
+#banner .bannerText .locationIcon iconify-icon {
+    height: 48px;
+    width: 48px;
+    font-size: 48px;
+}
+#banner .bannerText .locationIcon {
+    margin-right: 15px;
+}
+#banner .bannerText .bannerCnt h4 {
+    font-weight: 600;
+    font-size: 30px;
+    line-height: 36px;
+    margin-bottom: 5px;
+}
+#banner .bannerText .bannerCnt p {
+    font-size: 18px;
+    line-height: 24px;
+}
+#banner .bannerBtn {
+    display: flex;
+    align-items: center;
+     background: #ef9919;
+      padding: 10px 50px;
+    border-radius: 50px;
+}
+#banner .bannerBtn a {
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+    color: #081621;
+    font-size: 15px;
+    line-height: 20px;
+    height: auto;
+    border: none;
+    width: fit-content;
+}
+#banner .bannerBtn .searchIcon.iconWrap {
+    background: none;
+    color:#081621;
+}
+/* banner section styling end */
